@@ -1,0 +1,13 @@
+{
+  "name": "zarok",
+  "displayName": "Zarok",
+  "version": "1.0.0",
+  "description": "Plan your day in Zarok from Claude, and let Claude keep a work log you can read: a folder with what it is doing, what waits for you and what is done.",
+  "author": { "name": "Zarok", "url": "https://zarok.app" },
+  "homepage": "https://zarok.app/ai-connector",
+  "license": "MIT",
+  "keywords": ["planner", "habits", "tasks", "day plan", "work log"],
+  "privacyPolicyUrl": "https://zarok.app/privacy",
+  "termsOfServiceUrl": "https://zarok.app/terms",
+  "supportUrl": "https://zarok.app/ai-connector"
+}

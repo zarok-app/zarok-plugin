@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "zarok": { "type": "http", "url": "https://zarok.app/mcp" }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -f \"${CLAUDE_PROJECT_DIR:-.}/Claude/JOURNAL.md\" ]; then echo 'This project has a work log in the Claude folder. Keep it for every task as the zarok-worklog skill says: read Claude/JOURNAL.md and Claude/tasks.json first, then update them as you work.'; fi; exit 0"
+          }
+        ]
+      }
+    ]
+  }
+}

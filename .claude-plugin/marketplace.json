@@ -1,0 +1,15 @@
+{
+  "name": "zarok-plugin",
+  "description": "Zarok day planner for Claude.",
+  "owner": {
+    "name": "Zarok",
+    "url": "https://zarok.app"
+  },
+  "plugins": [
+    {
+      "name": "zarok",
+      "source": "./",
+      "description": "Zarok day planner connector, day-planning skill and a readable work log."
+    }
+  ]
+}
