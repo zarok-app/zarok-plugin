@@ -7,6 +7,14 @@ description: A work log the person can read. Use when the person asks you to kee
 
 Start the log when the person asks for it. Once `Claude/JOURNAL.md` exists in a project, keep it for every task there, small or large, before doing the work.
 
+When you start the log in a project, also add this line to the project's `CLAUDE.md` (create the file if there is none), so that later sessions keep the log too:
+
+```
+Keep the work log in the Claude folder for every task, as the zarok-worklog skill says.
+```
+
+If the person asks to stop the log, remove that line.
+
 The person should be able to open one folder and see, without asking you: what you are doing now, what is done, what is waiting for them, and what you changed. Another agent should be able to read the same folder and continue the work.
 
 ## Folder
