@@ -9,7 +9,7 @@
     {
       "name": "zarok",
       "source": "./",
-      "description": "Zarok day planner connector, day-planning skill and a readable work log."
+      "description": "Zarok day planner connector, day-planning skill and an optional work log that Claude starts only after you agree."
     }
   ]
 }
